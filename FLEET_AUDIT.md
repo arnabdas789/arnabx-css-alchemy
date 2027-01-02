@@ -1,7 +1,7 @@
-# arnabx-css-alchemy — Deep AST & Security Audit (Pass #1)
+# arnabx-css-alchemy — Deep AST & Security Audit (Pass #2)
 
-- **Last Verified:** `2027-01-02 14:01:19 IST`
-- **Total Files:** `11` | **Total Lines:** `87`
+- **Last Verified:** `2027-01-02 14:03:48 IST`
+- **Total Files:** `13` | **Total Lines:** `105`
 - **Python AST Functions/Classes:** `0` | **JS Functions:** `0`
 - **Security Sink Warnings:** `0`
-- **Merkle Seal:** `00DDD02FDF79FBF2`
+- **Merkle Seal:** `EF49426571347EEF`
